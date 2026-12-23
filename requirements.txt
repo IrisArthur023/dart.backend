@@ -5,8 +5,12 @@ alembic
 psycopg2-binary
 pydantic
 pydantic-settings
+email-validator
 pyjwt
 pwdlib[argon2]
+cryptography
+google-auth
+python-dotenv
 python-multipart
 apscheduler
 pytest
